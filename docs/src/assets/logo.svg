@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="512" height="512"
+     viewBox="0 0 512 512"
+     fill="none"
+     role="img"
+     aria-labelledby="title desc">
+
+  <title id="title">AoGRecipeUtil.jl</title>
+  <desc id="desc">
+    Native Makie geometry enclosed by adapter brackets,
+    with Julia-colored data points and a validation check.
+  </desc>
+
+  <!-- Julia Blue: AoG adapter -->
+  <g stroke="#000000"
+     stroke-width="26"
+     stroke-linecap="round"
+     stroke-linejoin="round">
+    <path d="M132 76 H76 V436 H132"/>
+    <path d="M380 76 H436 V436 H380"/>
+  </g>
+
+  <!-- Native Makie recipe geometry -->
+  <path d="M150 310 L247 156 L354 270"
+        stroke="#4063D8"
+        stroke-width="24"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <!-- Julia's three signature dots -->
+  <circle cx="150" cy="310" r="36" fill="#CB3C33"/>
+  <circle cx="247" cy="156" r="36" fill="#389826"/>
+  <circle cx="354" cy="270" r="36" fill="#9558B2"/>
+
+  <!-- Recipe validation -->
+  <path d="M215 359 L249 393 L315 327"
+        stroke="#f4b003"
+        stroke-width="25"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+</svg>
